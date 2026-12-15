@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"161 records, 161 unique orders; ORDER-0001 amount 777; ORDER-0005 amount 900; ORDER-0161 exists","161 records, 161 unique orders; ORDER-0001 amount 777; ORDER-0005 amount 900; ORDER-0161 exists: True",PASS,Colab output from T01
+T02,Missing or empty input,Missing input file should raise FileNotFoundError; existing output should remain at 161 records,FileNotFoundError handled successfully; current output records: 161,PASS,Colab output from T02
+T03,Constraint violation,Negative amount should be rejected; existing output should remain at 161 records,ValueError handled successfully: Amount must be non-negative; current output records: 161,PASS,Colab output from T03
